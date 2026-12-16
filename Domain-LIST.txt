@@ -2,3 +2,4 @@ qwen.ai
 chat.qwen.ai
 www.deepseek.com
 www.kimi.com
+www.kimi.ai
